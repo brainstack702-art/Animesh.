@@ -1,0 +1,2 @@
+# Animesh.
+My trading journey 
